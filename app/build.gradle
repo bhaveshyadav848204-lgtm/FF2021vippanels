@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.ff2021vip'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.example.ff2021vip'
+        minSdk 26
+        targetSdk 28
+        versionCode 1
+        versionName '1.0'
+    }
+}
